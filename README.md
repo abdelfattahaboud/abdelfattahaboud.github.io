@@ -1,4 +1,4 @@
-# 🌐 Abdelfattah Ashraf — Interactive Animated Profile
+# 🌐 Abdelfattah Aboud — Interactive Animated Profile
 
 <p align="center">
   <b>Live site:</b> <a href="https://abdelfattahaboud.github.io/">abdelfattahaboud.github.io</a>
