@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdelfattah Ashraf — Data Engineer</title>
+<meta name="description" content="Interactive animated profile of Abdelfattah Ashraf, Data Engineer — ETL pipelines, SQL, BI dashboards, and Python apps.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scrollProgress"></div>
+
+<header class="nav">
+  <a class="logo" href="#home">AA<span>//</span>data</a>
+  <nav>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="themeToggle" class="theme-btn" aria-label="Toggle light and dark theme">☀️</button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Abdelfattah <span class="grad">Ashraf</span></h1>
+      <h2 class="typed-line"><span id="typed">Data Engineer</span><span class="cursor">|</span></h2>
+      <p class="hero-desc">
+        I build data pipelines that don't stop at the notebook — raw, messy data goes in;
+        dashboards, models, and shipped software come out.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#projects">🚀 Explore Projects</a>
+        <a class="btn ghost" href="https://github.com/abdelfattahaboud" target="_blank" rel="noopener">🐙 GitHub Profile</a>
+        <a class="btn ghost" href="https://linkedin.com/in/abdelfattahashraf80" target="_blank" rel="noopener">💼 LinkedIn</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="num" data-target="20" data-suffix="+">0</span><span class="label">Projects &amp; Labs Built</span></div>
+        <div class="stat"><span class="num" data-target="14" data-suffix="">0</span><span class="label">Public GitHub Repos</span></div>
+        <div class="stat"><span class="num" data-target="6" data-suffix="">0</span><span class="label">NTI Training Projects</span></div>
+        <div class="stat"><span class="num" data-target="3" data-suffix="">0</span><span class="label">BI Tools Used Daily</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section id="pipeline" class="section reveal">
+    <p class="section-tag">// how I work</p>
+    <h2 class="section-title">The Data Pipeline <span class="grad">Playbook</span></h2>
+    <p class="section-sub">Click each stage to see how real projects flow through it.</p>
+
+    <div class="pipeline-track" role="tablist" aria-label="Data pipeline stages">
+      <button class="stage active" data-stage="extract" role="tab" aria-selected="true"><span class="stage-icon">⛏️</span>Extract</button>
+      <div class="connector"><span class="dot"></span></div>
+      <button class="stage" data-stage="transform" role="tab" aria-selected="false"><span class="stage-icon">🧹</span>Transform</button>
+      <div class="connector"><span class="dot"></span></div>
+      <button class="stage" data-stage="load" role="tab" aria-selected="false"><span class="stage-icon">🗄️</span>Load</button>
+      <div class="connector"><span class="dot"></span></div>
+      <button class="stage" data-stage="visualize" role="tab" aria-selected="false"><span class="stage-icon">📊</span>Visualize</button>
+    </div>
+
+    <div class="stage-panel" id="stagePanel">
+      <h3 id="stageTitle">Extract — gather data from anywhere</h3>
+      <p id="stageDesc"></p>
+      <ul id="stageExamples"></ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section reveal">
+    <p class="section-tag">// selected work</p>
+    <h2 class="section-title">Projects <span class="grad">Explorer</span></h2>
+    <p class="section-sub">Filter or search the real projects from my repositories — click any card for the case study.</p>
+
+    <div class="project-controls">
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="etl">Pipelines &amp; ETL</button>
+        <button class="chip" data-filter="sql">SQL</button>
+        <button class="chip" data-filter="bi">BI &amp; Dashboards</button>
+        <button class="chip" data-filter="ml">Python &amp; ML</button>
+        <button class="chip" data-filter="apps">Apps &amp; Tools</button>
+      </div>
+      <input id="projectSearch" type="search" placeholder="🔍 Search projects or tools…" aria-label="Search projects">
+    </div>
+    <p id="visibleCount" class="visible-count"></p>
+
+    <div class="grid" id="projectGrid">
+      <article class="card tilt" tabindex="0" data-project="citymart" data-cat="etl bi" data-search="citymart supermarket etl pandas power bi sales wrangling capstone">
+        <div class="card-top"><span class="card-icon">🛒</span><span class="badge">ETL · BI</span></div>
+        <h3>CityMart — Supermarket Sales ETL</h3>
+        <p>End-to-end wrangling of supermarket sales data into a cleaned dataset and a Power BI dashboard.</p>
+        <div class="tags"><span>Pandas</span><span>Power BI</span><span>CSV</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="skylink" data-cat="bi" data-search="skylink churn telecom power bi customers retention">
+        <div class="card-top"><span class="card-icon">📡</span><span class="badge">BI</span></div>
+        <h3>SkyLink Churn Analysis</h3>
+        <p>Telecom churn explored by state, age, contract, payment, tenure, and service-call charges.</p>
+        <div class="tags"><span>Power BI</span><span>Excel</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="nova" data-cat="bi" data-search="nova commerce marketing campaigns ctr cpa roas power bi freelance">
+        <div class="card-top"><span class="card-icon">🚀</span><span class="badge">BI · Freelance</span></div>
+        <h3>Nova Commerce Marketing</h3>
+        <p>First freelance analysis: campaign performance across CTR, conversion, CPC, CPA, and ROAS.</p>
+        <div class="tags"><span>Power BI</span><span>Excel</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="covid" data-cat="sql" data-search="covid sql server deaths vaccinations joins ctes window functions">
+        <div class="card-top"><span class="card-icon">🦠</span><span class="badge">SQL</span></div>
+        <h3>COVID-19 SQL Exploration</h3>
+        <p>Deaths vs. cases and infection rates with joins, CTEs, temp tables, window functions, and views.</p>
+        <div class="tags"><span>SQL Server</span><span>CTEs</span><span>Views</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="nashville" data-cat="sql etl" data-search="nashville housing sql cleaning data standardization excel">
+        <div class="card-top"><span class="card-icon">🏠</span><span class="badge">SQL · Cleaning</span></div>
+        <h3>Nashville Housing Cleaning</h3>
+        <p>Cleaning messy housing records in SQL — standardizing dates and filling missing property addresses.</p>
+        <div class="tags"><span>SQL Server</span><span>Data Cleaning</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="chinook" data-cat="sql bi" data-search="chinook sql music store artist album revenue customers udacity tableau">
+        <div class="card-top"><span class="card-icon">🎵</span><span class="badge">SQL · Udacity</span></div>
+        <h3>Chinook Music Store SQL</h3>
+        <p>Business questions over a music-store database — top artists, best customers, MPEG = 84% of sales.</p>
+        <div class="tags"><span>SQL</span><span>Business Analysis</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="imdb" data-cat="etl bi" data-search="imdb movies excel cleaning profit genres dataset">
+        <div class="card-top"><span class="card-icon">🎬</span><span class="badge">ETL · Excel</span></div>
+        <h3>IMDb Movie Analysis</h3>
+        <p>Cleaned 3,588 films down to 3,239 trustworthy rows, then ranked profit and ratings in Excel.</p>
+        <div class="tags"><span>Excel</span><span>Data Cleaning</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="music" data-cat="ml etl" data-search="music recommendation spotify tfidf cosine similarity streamlit nlp lyrics">
+        <div class="card-top"><span class="card-icon">🎧</span><span class="badge">ML · NLP</span></div>
+        <h3>Music Recommendation System</h3>
+        <p>Lyrics in, similar songs out — TF-IDF + cosine similarity served in Streamlit with Spotify artwork.</p>
+        <div class="tags"><span>Scikit-learn</span><span>Streamlit</span><span>Spotify API</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="face" data-cat="ml apps" data-search="face recognition attendance opencv firebase webcam attendance">
+        <div class="card-top"><span class="card-icon">📸</span><span class="badge">ML · Real-time</span></div>
+        <h3>Face Recognition Attendance</h3>
+        <p>Webcam faces matched against saved encodings and logged to Firebase in real time.</p>
+        <div class="tags"><span>OpenCV</span><span>Firebase</span><span>face_recognition</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="scraping" data-cat="etl ml" data-search="web scraping stock yfinance beautifulsoup plotly tesla gamestop">
+        <div class="card-top"><span class="card-icon">📈</span><span class="badge">Ingestion</span></div>
+        <h3>Stock Web Scraping (IBM)</h3>
+        <p>Tesla &amp; GameStop prices via yfinance and revenue tables via BeautifulSoup — then Plotly graphs.</p>
+        <div class="tags"><span>yfinance</span><span>BeautifulSoup</span><span>Plotly</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="shutdown" data-cat="apps" data-search="shutdown timer tkinter pillow desktop exe windows countdown">
+        <div class="card-top"><span class="card-icon">🌙</span><span class="badge">Desktop App</span></div>
+        <h3>Shutdown Timer</h3>
+        <p>A custom-drawn gradient countdown timer that shuts down Windows on schedule — shipped as an `.exe`.</p>
+        <div class="tags"><span>Tkinter</span><span>Pillow</span><span>PyInstaller</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+
+      <article class="card tilt" tabindex="0" data-project="battery" data-cat="apps" data-search="battery widget bluetooth tkinter powershell windows floating">
+        <div class="card-top"><span class="card-icon">🔋</span><span class="badge">Desktop App</span></div>
+        <h3>Battery Widget</h3>
+        <p>A floating transparent widget showing Bluetooth battery levels, refreshed in the background.</p>
+        <div class="tags"><span>Tkinter</span><span>PowerShell</span><span>PyInstaller</span></div>
+        <span class="open-hint">Open case study →</span>
+      </article>
+    </div>
+    <p id="noResults" class="no-results" hidden>No projects match — try a different search or filter. 🙂</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section reveal">
+    <p class="section-tag">// toolbox</p>
+    <h2 class="section-title">Skills by <span class="grad">Evidence</span></h2>
+    <p class="section-sub">Everything below is backed by a repo on this profile — hover a card.</p>
+    <div class="skill-grid">
+      <div class="skill-card">
+        <h3>🧪 Data Engineering &amp; Wrangling</h3>
+        <div class="chips"><span>Python</span><span>Pandas</span><span>Jupyter</span><span>Data Cleaning</span><span>ETL</span><span>NumPy</span></div>
+        <p>CityMart capstone · Cars &amp; Fuel-Econ notebooks · Customer Call List cleaning</p>
+      </div>
+      <div class="skill-card">
+        <h3>🗄️ SQL &amp; Databases</h3>
+        <div class="chips"><span>SQL Server</span><span>PostgreSQL</span><span>Joins &amp; CTEs</span><span>Window Functions</span><span>Views</span></div>
+        <p>COVID exploration · Nashville Housing · Chinook DB · DataCamp PostgreSQL study</p>
+      </div>
+      <div class="skill-card">
+        <h3>📊 BI &amp; Visualization</h3>
+        <div class="chips"><span>Power BI</span><span>Tableau</span><span>Excel</span><span>Matplotlib / Seaborn</span><span>Plotly</span></div>
+        <p>SkyLink churn · Nova Commerce KPIs · CityMart dashboard · US Census Tableau</p>
+      </div>
+      <div class="skill-card">
+        <h3>🌐 Ingestion, APIs &amp; Apps</h3>
+        <div class="chips"><span>Web Scraping</span><span>yfinance</span><span>Spotify API</span><span>Firebase</span><span>Streamlit</span><span>Tkinter</span></div>
+        <p>Stock scraping · Music recommender · Face attendance · Shutdown Timer &amp; Battery Widget</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section reveal">
+    <p class="section-tag">// the path so far</p>
+    <h2 class="section-title">My Data <span class="grad">Journey</span></h2>
+    <div class="timeline">
+      <div class="t-item reveal"><span class="t-dot"></span><h3>Day Zero — Linux &amp; Git</h3><p>First ALX steps: terminal, shell scripts, and first commits (<code>zero_day</code>, <code>alx-pre_course</code>).</p></div>
+      <div class="t-item reveal"><span class="t-dot"></span><h3>Foundations — SQL, Excel &amp; Tableau</h3><p>Udacity Business Analytics Nanodegree and DataCamp PostgreSQL work (<code>Udacity</code>, <code>Datacamp_platform</code>).</p></div>
+      <div class="t-item reveal"><span class="t-dot"></span><h3>Practice — SQL &amp; Pandas Portfolio</h3><p>COVID exploration, Nashville Housing cleaning, and pandas notebooks from raw files to insights (<code>PortfolioProjects</code>).</p></div>
+      <div class="t-item reveal"><span class="t-dot"></span><h3>Applied — NTI Training &amp; Freelance</h3><p>Six end-to-end projects plus a first freelance marketing analysis with Power BI (<code>NTI-DataAnalysis</code>).</p></div>
+      <div class="t-item reveal"><span class="t-dot"></span><h3>Shipping Software</h3><p>Real-time face attendance, a Streamlit music recommender, stock scraping, and desktop apps released as executables.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section reveal contact">
+    <p class="section-tag">// contact</p>
+    <h2 class="section-title">Let's build a <span class="grad">data pipeline</span> together</h2>
+    <p class="section-sub">Data engineering roles, freelance analytics, or a collaboration — my inbox is open.</p>
+    <div class="hero-ctas">
+      <a class="btn primary" href="mailto:abdelfattahashraf80@gmail.com">✉️ Email Me</a>
+      <a class="btn ghost" href="https://linkedin.com/in/abdelfattahashraf80" target="_blank" rel="noopener">💼 LinkedIn</a>
+      <a class="btn ghost" href="https://drive.google.com/file/d/13Ab35Oyp_5k6liDoIAduhFEl54RxU3J4/view?usp=drive_link" target="_blank" rel="noopener">📄 Resume</a>
+      <a class="btn ghost" href="https://github.com/abdelfattahaboud?tab=repositories" target="_blank" rel="noopener">🐙 All Repositories</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Abdelfattah Ashraf — Data Engineer · Built as an interactive profile from real projects.</p>
+</footer>
+
+<!-- PROJECT MODAL -->
+<div id="modalBackdrop" class="backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+    <p id="modalCats" class="modal-cats"></p>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <ul id="modalPoints"></ul>
+    <div id="modalStack" class="tags"></div>
+    <a id="modalLink" class="btn primary small" href="#" target="_blank" rel="noopener">View on GitHub →</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
